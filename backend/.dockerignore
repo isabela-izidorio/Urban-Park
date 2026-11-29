@@ -1,0 +1,18 @@
+# Arquivos gerados pelo Maven
+target/
+
+# Arquivos do Git
+.git/
+
+# Arquivos de log
+*.log
+
+# Arquivos de configuração local
+.env
+.env.*
+
+# Credenciais Firebase
+serviceAccountKey.json
+*service-account*.json
+*firebase-adminsdk*.json
+credentials.json

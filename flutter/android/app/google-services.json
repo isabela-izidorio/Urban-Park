@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "322437930226",
+    "project_id": "urbanpark-4f4ab",
+    "storage_bucket": "urbanpark-4f4ab.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:322437930226:android:220efa58d8d6220c4b046b",
+        "android_client_info": {
+          "package_name": "com.example.urban_park"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDFHSt7x-fmFevYYO1jvlvZbVDn98HFgus"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

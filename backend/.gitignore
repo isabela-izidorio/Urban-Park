@@ -1,0 +1,9 @@
+target/
+*.log
+serviceAccountKey.json
+*service-account*.json
+*firebase-adminsdk*.json
+.env
+.env.*
+*.pem
+*.key

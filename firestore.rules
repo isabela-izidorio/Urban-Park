@@ -1,0 +1,10 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // O aplicativo acessa o Firestore somente pelo backend Spring Boot.
+    // O Firebase Admin SDK do servidor não é limitado por estas regras.
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}
